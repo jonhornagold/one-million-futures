@@ -9,6 +9,1010 @@
   },
   "stories": [
     {
+      "id": "20261211-cyp-now-52a670",
+      "status": "approved",
+      "type": "news",
+      "outlet": "CYP Now",
+      "title": "MPs to examine role of education system in preventing NEETs",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSmlMMDZUMXlHa3diN3JYaFJMZ1lwR0FJdXdOR2lBV1JBQnJNeFNhMlZLUk10SG9sV3FVVzNXYUtHN2R1aTJGTG1QWnltWF9tR3FiYzF0S0t4b3JKc1MtWGxuQUJ3UDBZcVh0OUJZVzcwV1ZnRTJkSk8xZVoxTGtsQkNHLVVFTEZnNGNCMlZhYXh2eE9iQzRId01scVNlZw?oc=5",
+      "date": "2026-12-11",
+      "summary": "",
+      "themes": [
+        "Education & FE",
+        "Politics"
+      ],
+      "foundVia": "google",
+      "addedOn": "2026-12-11",
+      "needsSummary": true,
+      "linkIsRedirect": true
+    },
+    {
+      "id": "20261211-daily-mail-05fb51",
+      "status": "approved",
+      "type": "news",
+      "outlet": "Daily Mail",
+      "title": "Experts weigh in on how parents can prevent YOUR child becoming a Neet",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS1VicWxDMG5kYTJ6MVNHX2dvSFlpVXZ4Z0E1dU03LXJxYkl1bm92cjJBajc1NnlpUEFyempfQzVDV0NVbGhQUzdNYWFuSW9FNVl1ekRrVXFhY0Vwd2ZEWjlLa0lRckF5RkpPQmZleDMzcVlHRy1RcXFKNmJ0bThCVmZRUXBSRlRmalhzZGFHbjd1ckNub1E?oc=5",
+      "date": "2026-12-11",
+      "summary": "",
+      "themes": [],
+      "foundVia": "google",
+      "addedOn": "2026-12-11",
+      "needsSummary": true,
+      "linkIsRedirect": true
+    },
+    {
+      "id": "20261211-fe-news-44e6cf",
+      "status": "approved",
+      "type": "news",
+      "outlet": "FE News",
+      "title": "The Milburn Review. Part 3: Ready or Not",
+      "url": "https://www.fenews.co.uk/exclusive/the-milburn-review-part-3-ready-or-not/",
+      "date": "2026-12-11",
+      "summary": "This is the third in a four-part series on The Milburn Review. In Part 1, I looked at the moment we’re in. In Part 2,… The Milburn Review. Part 3: Ready or Not was published on FE News by Neil Wolstenholme, Kloodle Chairman…",
+      "themes": [
+        "Education & FE"
+      ],
+      "foundVia": "feed",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261211-lancaster-university-b5b832",
+      "status": "approved",
+      "type": "news",
+      "outlet": "Lancaster University",
+      "title": "Milburn’s Youth Opportunity Service must not overlook ethnic inequalities",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdDBTMnhtS1g2UkdKc25nY3RpOHpiZkE4OHNLakdLWEpfYVFjSHU2bExtS3ZjaWY4M192YXdRNUpHT1pvQjJYUl83SXBab2JTX292TV9CX3RiNW9ra3F1d1RKMHNHM2o1dVI0SXZpWFhVN2k3QllLbHgwbldiYnBSQ1lQUkFzOE5fNThwUzdCTi1FdnlhSUxLd2ZrX0JFWnI3YzBjQlo3VUJiNnN4MktyNlo4N0dvcTMxbUpndDBGUlZzXzZUTkt5V2JBUURMWm5zdUh5LUJn?oc=5",
+      "date": "2026-12-11",
+      "summary": "",
+      "themes": [],
+      "foundVia": "google",
+      "addedOn": "2026-12-11",
+      "needsSummary": true,
+      "linkIsRedirect": true
+    },
+    {
+      "id": "20261211-radio-news-hub-8539d8",
+      "status": "approved",
+      "type": "news",
+      "outlet": "Radio News Hub",
+      "title": "Milburn says changes to tackle treatment of Neets will not be ‘pain-free’",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ0x3YWwxRTRSTk1XRzVYYjFvT0V4dXBlalVmYmhEbXA5YU5qNnhsV3I0YUtzY1lnakFvVEM0dVpUTTMtNnQwVjhvZXpXT0NyV3ZzWHNPaERBdDhSZWoxRlJCT2YwSWdoWURTRDh4dHlvLUtjOElmTmlIQzRudVBXMDFYNzlrZzYtZWRMMDFMZzVUQzJ4M0RlaUhQMlZWVTQ1eXI3YTJ6SjZRRkwyN0w1NU9JT1VlN1ZMcENyV3FfVQ?oc=5",
+      "date": "2026-12-11",
+      "summary": "",
+      "themes": [],
+      "foundVia": "google",
+      "addedOn": "2026-12-11",
+      "needsSummary": true,
+      "linkIsRedirect": true
+    },
+    {
+      "id": "20261211-tees-business-87f94d",
+      "status": "approved",
+      "type": "news",
+      "outlet": "Tees Business",
+      "title": "Why tackling NEET is everyone’s business",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObklXNUZWWDYydF95Qi02YmxMQmc4QThIdlY5eFhoVU1PZ0paclB4RFZVTjl1YmQ2VUNZQjZRNF9FNlZYaUdNSnpBZHhXTFdVUThZR2huWGZhVG5SeHR2NjVVN2xLX3ZiSjNndmNtNV94UUhtbHJJclJRbmJ0TkZPbnpobTE?oc=5",
+      "date": "2026-12-11",
+      "summary": "",
+      "themes": [
+        "Employers"
+      ],
+      "foundVia": "google",
+      "addedOn": "2026-12-11",
+      "needsSummary": true,
+      "linkIsRedirect": true
+    },
+    {
+      "id": "20261211-tvguide-co-uk-36eb7f",
+      "status": "approved",
+      "type": "news",
+      "outlet": "TVGuide.co.uk",
+      "title": "Work and Pensions Committee on the Milburn Review on BBC Parliament: full details and when it's on",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc3ZDNEFTZzNBU1d6WmluQjZRWGtCSnRtQlRYWGthLUllWTNOVVRta21VUm9BSXgySmxfT2ZWS0RpaEdJRnVaelViN3NlbVNydGZESm5Nd1hXNXZEQmlnNGtOZzZ3dy1QeTVUaGN4SU5xaGFjT0pfZERackptQ18zaXJ3VVJMdG45T1FtZENFbXVtVGt3Wk5fZDBmbjA3ZU1wdEkzYU12cHh1cDQwMDBIVjRQQnkxdGs1MXJaY1dn?oc=5",
+      "date": "2026-12-11",
+      "summary": "",
+      "themes": [
+        "Politics"
+      ],
+      "foundVia": "google",
+      "addedOn": "2026-12-11",
+      "needsSummary": true,
+      "linkIsRedirect": true
+    },
+    {
+      "id": "20261211-wired-gov-2bf337",
+      "status": "approved",
+      "type": "news",
+      "outlet": "Wired-Gov",
+      "title": "The Milburn Review and the Timms Review: What they mean for homelessness",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQelZGdVdZV0JXSlhBbklxcHo0RU1pcUt4MkRKa2ZlSm9mME5URHFST29pcTB3MTdTWGpCRGthRW41dy1Mcmx3S1gyUDhXNnd5dlJVdlg1X2dtekF3VVlIZTFEMmFrbDB0d2loalF3c21zXzVaSndmNjVGT1hSc2gxOXBuZUh3MjktNkhvdEdyZ2NVN1AxRXlMQmt6SVN4UGxnQ1J6M0xSSWNCRTE4aXdQa1pFOS1DeV9BNXlMS0xLS3djY3RvbmtOcWdJVFIxSnoyWW01Rw?oc=5",
+      "date": "2026-12-11",
+      "summary": "",
+      "themes": [],
+      "foundVia": "google",
+      "addedOn": "2026-12-11",
+      "needsSummary": true,
+      "linkIsRedirect": true
+    },
+    {
+      "id": "20261210-bbc-766718",
+      "status": "approved",
+      "type": "news",
+      "outlet": "BBC",
+      "title": "Work and Pensions Committee on the Milburn Review",
+      "url": "https://www.bbc.co.uk/programmes/m0036kt8",
+      "date": "2026-12-10",
+      "summary": "Coverage of the Work and Pensions select committee session on the Milburn review into young people and work, from Wednesday 2 December.",
+      "themes": [],
+      "foundVia": "bing",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261210-computer-weekly-e7a27d",
+      "status": "approved",
+      "type": "news",
+      "outlet": "Computer Weekly",
+      "title": "Turning NEETs into Taxpayers – Delivering the Milburn Agenda",
+      "url": "https://www.computerweekly.com/blog/When-IT-Meets-Politics/Turning-NEETs-into-Taxpayers-Delivering-the-Milburn-Agenda",
+      "date": "2026-12-10",
+      "summary": "The commercial analyses of demand for skills that are used by recruitment agencies to advise clients indicate massive variations in demand, but public sector planners rarely have budgets to…",
+      "themes": [
+        "Employers"
+      ],
+      "foundVia": "bing",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261210-disability-news-service-66fadc",
+      "status": "approved",
+      "type": "news",
+      "outlet": "Disability News Service",
+      "title": "Milburn’s recommendations would cause ‘huge destitution’ among young disabled people, MPs hear",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeFRieVBWVWFGTnRjalZQTFFlTDUxd1RCenNuMnBlWUVfbjdfVlRYSnQ3Z1FpZDFJU1Q0WnJWdjFOb1VFdzRzQkNVSUtJXzZmakdWUmMtNE85QmE1ay1TM1d5U095WWU2bUNyTUlmaDNaeVVWLXZIbUtuaXNLdWl3S3JlMzQtMnBNRjktQnZqZ1g2bENoUlh2NTRObFRIMlV0VGRxTGxIRlpFd3BKMDBDTUp2LWxiUVBxb01ucVdUWHBkcncxMEYyaA?oc=5",
+      "date": "2026-12-10",
+      "summary": "",
+      "themes": [
+        "SEND",
+        "Politics"
+      ],
+      "foundVia": "google",
+      "addedOn": "2026-12-11",
+      "needsSummary": true,
+      "linkIsRedirect": true
+    },
+    {
+      "id": "20261210-fair-play-talks-36f91e",
+      "status": "approved",
+      "type": "news",
+      "outlet": "Fair Play Talks",
+      "title": "Locked Out of Work: 10 Findings That Expose Britain's Youth Employment and Inclusion Crisis",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZmxlbDRlYjV6clIyNE1zV2xrQlh0UEFfSi1QNkFabV83cElPMWpWZXdER1pTZWgxaVN3cUhMMDMxZ2tXeHlRVExtVHJZQmpkM2JqRmpGN3cwWl9DUHZVa0tnRWEtZWlWdzNSaW5SUWJZVGluSWdNcTFNUzVIV3dLdFMwSDBSSndyV0pLNjJZdjJoeTRRRmhnX1h0eXp5c0RYd19wTVVNUXhYUy0wMl8zZEtpcW5ZZkduOXVua1lyRjlYRS1mNFZiUjdScw?oc=5",
+      "date": "2026-12-10",
+      "summary": "",
+      "themes": [],
+      "foundVia": "google",
+      "addedOn": "2026-12-11",
+      "needsSummary": true,
+      "linkIsRedirect": true
+    },
+    {
+      "id": "20261210-hull-live-8c27a6",
+      "status": "approved",
+      "type": "news",
+      "outlet": "Hull Live",
+      "title": "'Back Humber energy investments to tackle NEETs crisis' Government minister is urged",
+      "url": "https://www.msn.com/en-gb/news/other/back-humber-energy-investments-to-tackle-neets-crisis-government-minister-is-urged/ar-AA2jeGUD",
+      "date": "2026-12-10",
+      "summary": "'Our message to the Minister was that the Humber has a vital role to play in Britian’s ambitions for economic growth and industrial…",
+      "themes": [
+        "Politics",
+        "Economy"
+      ],
+      "foundVia": "google",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261210-learning-disability-toda-b26cbd",
+      "status": "approved",
+      "type": "news",
+      "outlet": "Learning Disability Today",
+      "title": "NEET inquiry to examine support for young people at risk",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPclA3S19SU0tlNU1JS1VqOWRTYmxWQTFKVEhlTlpWbFV0eHlLVU9pdllwZWhTSFV3aDhjV0JQZFZuR21oU0xaMW9TMFlmWkc5TExIdXVScjBXeHZ1YmNtaVRzS0RlZkJvSUFuSVBoVTJRdHZPVjd0RXlsTnhEelV5RUtZZHR2U3RCUmpwTFEtOTVqMnk3RTNDUGlnUmVaaHd0M0sxNXFNOA?oc=5",
+      "date": "2026-12-10",
+      "summary": "",
+      "themes": [],
+      "foundVia": "google",
+      "addedOn": "2026-12-11",
+      "needsSummary": true,
+      "linkIsRedirect": true
+    },
+    {
+      "id": "20261210-politics-home-caca4f",
+      "status": "approved",
+      "type": "news",
+      "outlet": "Politics Home",
+      "title": "The House Opinion Article | Milburn’s NEET review has a gender blind spot",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMk9hbVIwOVpkLWsyT1cxbHlsS3BGdHl4UVBVdmxNOFU3RmlJTVA5aWpOZVhjVnBqOTlfNTZaVkdIS2J2UnNvNTdVWGk2WXI0R1JFakJEalBzeEhYekxlcGFjbmdCa1hMQ2tCbUlqMjV2enFLeVgyUkE3RzRtRlI2eERzWXRiaGNoR2M4?oc=5",
+      "date": "2026-12-10",
+      "summary": "",
+      "themes": [],
+      "foundVia": "google",
+      "addedOn": "2026-12-11",
+      "needsSummary": true,
+      "linkIsRedirect": true
+    },
+    {
+      "id": "20261210-politicshome-d77212",
+      "status": "approved",
+      "type": "news",
+      "outlet": "PoliticsHome",
+      "title": "Milburn’s NEET review has a gender blind spot",
+      "url": "https://www.politicshome.com/opinion/article/milburns-neet-review-gender-blind-spot",
+      "date": "2026-12-10",
+      "summary": "On 17 November, Alan Milburn published his long-awaited young people and work report, which aims to bring down the proportion of young people…",
+      "themes": [],
+      "foundVia": "bing",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261210-the-london-school-of-eco-0efaec",
+      "status": "approved",
+      "type": "news",
+      "outlet": "The London School of Economics and Political Science",
+      "title": "Milburn vs Timms – common ground and differences in the Government’s NEETs and PIP Reviews",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdFV6MXlGRklneFNsampqQ25xdVpxUk5hMTc5a280SjAyZzlDQUhkNWlJTVJYUmx6bDV1SFFpcllIelZWbHNBTHQzLU9yWlBMamlYWEN6Z0tESUtQNFpiNndvdjdPVEhXSTQ3QnRObUFPNzdaRFpSeDF0Y1A4Tkw0U3MtYmRjQmFCYllHRVB5REZnRV8xYUJQYUhvQ1RPWDZFOE11aElmeHVRdGFZUk85RmhZM05aeW8zYThaZ2luaE9OTThBaWFIMHln?oc=5",
+      "date": "2026-12-10",
+      "summary": "",
+      "themes": [
+        "Benefits & welfare",
+        "Politics"
+      ],
+      "foundVia": "google",
+      "addedOn": "2026-12-11",
+      "needsSummary": true,
+      "linkIsRedirect": true
+    },
+    {
+      "id": "20261209-fe-news-4519ae",
+      "status": "approved",
+      "type": "news",
+      "outlet": "FE News",
+      "title": "In a Rejection Economy, Wales Cannot Afford to Close Another Door in the Face of our Youth",
+      "url": "https://www.fenews.co.uk/skills/in-a-rejection-economy-wales-cannot-afford-to-close-another-door-in-the-face-of-our-youth/",
+      "date": "2026-12-09",
+      "summary": "One of the findings I found most striking from the updated Milburn report last month was that of the UK’s ‘rejection economy’ and the hard… In a Rejection Economy, Wales Cannot Afford to Close Another Door in the Face of our Youth was published on…",
+      "themes": [
+        "Regional",
+        "Economy"
+      ],
+      "foundVia": "feed",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261209-fe-news-e09b10",
+      "status": "approved",
+      "type": "news",
+      "outlet": "FE News",
+      "title": "Apprenticeship Funding post Milburn, surely Time for Fresh Thinking",
+      "url": "https://www.fenews.co.uk/exclusive/apprenticeship-funding-post-milburn-surely-time-for-fresh-thinking/",
+      "date": "2026-12-09",
+      "summary": "Is a repeat formula of rising contributions, quotas and mixed messages really the best we can do? After a few years working abroad, I was… Apprenticeship Funding post Milburn, surely Time for Fresh Thinking was published on FE News by Richard Marsh…",
+      "themes": [
+        "Apprenticeships",
+        "Education & FE"
+      ],
+      "foundVia": "feed",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261209-personnel-today-d02bbf",
+      "status": "approved",
+      "type": "news",
+      "outlet": "Personnel Today",
+      "title": "Royal Mail to offer driving lessons in youth employment scheme",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSHA3LVo3bmdfQl9WSjl0bXYyWkRHc0JpU2FYeVptV0NBbjBXOWlwS1V0TU0tUkZESlhtS2xYS3QxYjJUZXlXckk5ZUU0ZU9vQXJlbGEzYU82UmZkckd4TDBLR1dFdnlPUDBkQ1didHRRdExXT3l1OW5zSldwd3JBY1owampVNU5nZGF6U0tPQjNRRkxTZEQtd1pCTTFLUQ?oc=5",
+      "date": "2026-12-09",
+      "summary": "",
+      "themes": [],
+      "foundVia": "google",
+      "addedOn": "2026-12-11",
+      "needsSummary": true,
+      "linkIsRedirect": true
+    },
+    {
+      "id": "20261209-wales-online-ef2a18",
+      "status": "approved",
+      "type": "news",
+      "outlet": "Wales Online",
+      "title": "Royal Mail major announcement on jobs as DWP and Alan Milburn issue statements",
+      "url": "https://www.msn.com/en-gb/news/other/royal-mail-major-announcement-on-jobs-as-dwp-and-alan-milburn-issue-statements/ar-AA2j8VBE",
+      "date": "2026-12-09",
+      "summary": "The new announcement also covers driving…",
+      "themes": [],
+      "foundVia": "google",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261208-children-young-people-no-37b141",
+      "status": "approved",
+      "type": "news",
+      "outlet": "Children & Young People Now",
+      "title": "Think-tank urges apprenticeship starts for disadvantaged young people to be tracked",
+      "url": "https://www.cypnow.co.uk/content/news/think-tank-urges-apprenticeship-starts-for-disadvantaged-young-people-to-be-tracked",
+      "date": "2026-12-08",
+      "summary": "Ministers should track how many disadvantaged young people start apprenticeships and at what level as part of the government’s response to the…",
+      "themes": [
+        "Apprenticeships",
+        "Politics"
+      ],
+      "foundVia": "bing",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261203-people-management-434e2a",
+      "status": "approved",
+      "type": "news",
+      "outlet": "People Management",
+      "title": "Employers can access incentives to hire young people amid ‘significant cost pressures’, says minister",
+      "url": "https://www.peoplemanagement.co.uk/article/1976797/employers-access-incentives-hire-young-people-amid-significant-cost-pressures-says-minister",
+      "date": "2026-12-03",
+      "summary": "Speaking at the Youth Employment Summit, Andrew Western also confirmed government acceptance of Milburn’s recommended opportunity and support…",
+      "themes": [
+        "Employers",
+        "Politics"
+      ],
+      "foundVia": "bing",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261202-bdaily-517e5b",
+      "status": "approved",
+      "type": "news",
+      "outlet": "Bdaily",
+      "title": "Milburn report is welcome - but more must be done",
+      "url": "https://bdaily.co.uk/articles/2026/12/02/milburn-report-is-welcome-but-more-work-to-be-done",
+      "date": "2026-12-02",
+      "summary": "The North East has one of the country’s higher rates of NEETs. Construction needs skilled workers for the region’s infrastructure, housing… | North East | Education | Manufacturing & Construction |…",
+      "themes": [
+        "Education & FE",
+        "Regional"
+      ],
+      "foundVia": "bing",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261202-gov-uk-5fc9e9",
+      "status": "approved",
+      "type": "official",
+      "outlet": "GOV.UK",
+      "title": "Britain’s biggest high street banks to offer work experience to thousands of teenagers",
+      "url": "https://www.gov.uk/government/news/britains-biggest-high-street-banks-to-offer-work-experience-to-thousands-of-teenagers",
+      "date": "2026-12-02",
+      "summary": "Lloyds Banking Group, HSBC and Nationwide to offer 6,500 work experience opportunities for young people just weeks after the Milburn Review.",
+      "themes": [],
+      "foundVia": "govuk",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261202-yahoo-news-uk-e9cdca",
+      "status": "approved",
+      "type": "news",
+      "outlet": "Yahoo News UK",
+      "title": "Bill Revans: What the Milburn review means for young people in Somerset",
+      "url": "https://uk.news.yahoo.com/bill-revans-milburn-review-means-050000884.html",
+      "date": "2026-12-02",
+      "summary": "Cllr Bill Revans says Somerset’s work to prevent young people becoming NEET shows how early intervention can improve opportunities.",
+      "themes": [],
+      "foundVia": "bing",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261201-the-guardian-9a6a1d",
+      "status": "approved",
+      "type": "news",
+      "outlet": "The Guardian",
+      "title": "Young disabled people could lose hundreds a month under benefits overhaul, modelling shows",
+      "url": "https://www.theguardian.com/world/2026/dec/01/young-disabled-people-lose-hundreds-benefits-overhaul",
+      "date": "2026-12-01",
+      "summary": "Charities warn Milburn proposals to scrap disability benefits for most under-25s risk deepening poverty and harming job…",
+      "themes": [
+        "Benefits & welfare",
+        "SEND"
+      ],
+      "foundVia": "bing",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261130-gov-uk-c150e4",
+      "status": "approved",
+      "type": "official",
+      "outlet": "GOV.UK",
+      "title": "Tens of thousands of clean energy roles for British NEETs",
+      "url": "https://www.gov.uk/government/news/tens-of-thousands-of-clean-energy-roles-for-british-neets",
+      "date": "2026-11-30",
+      "summary": "Government and industry join forces to help young people into work following Milburn Review…",
+      "themes": [
+        "Politics"
+      ],
+      "foundVia": "govuk",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261130-thebusinessdesk-com-2512e8",
+      "status": "approved",
+      "type": "news",
+      "outlet": "TheBusinessDesk.com",
+      "title": "Is Milburn’s NEET review papering over cracks of a shrinking jobs market?",
+      "url": "https://www.thebusinessdesk.com/yorkshire/news/2164374-is-milburn%E2%80%99s-neet-review-papering-over-cracks-of-a-shrinking-jobs-market",
+      "date": "2026-11-30",
+      "summary": "The recent Milburn report into the plight of NEET (not in employment, education or training) jobseekers highlighted the crisis for the UK’s young generation and the nation’s welfare budget.",
+      "themes": [
+        "Benefits & welfare",
+        "Education & FE"
+      ],
+      "foundVia": "bing",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261128-bbc-67f135",
+      "status": "approved",
+      "type": "news",
+      "outlet": "BBC",
+      "title": "Milburn report: Neets figure lower at 2.2% in Darlington",
+      "url": "https://www.bbc.co.uk/news/articles/cm0qjnv9k0x3o",
+      "date": "2026-11-28",
+      "summary": "A town has bucked the national trend by having a low number of young people not in education or training. Just 2.2% of 16 and 17 year olds in Darlington are classed as Neets, according to…",
+      "themes": [
+        "Education & FE"
+      ],
+      "foundVia": "bing",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261128-mansfield-and-ashfield-c-e79a35",
+      "status": "approved",
+      "type": "news",
+      "outlet": "Mansfield and Ashfield Chad",
+      "title": "Yemm backs youth plans outlined in Milburn Review",
+      "url": "https://www.msn.com/en-gb/news/other/yemm-backs-youth-plans-outlined-in-milburn-review/ar-AA2ircr0",
+      "date": "2026-11-28",
+      "summary": "Steve Yemm MP backs plans outlined in Milburn…",
+      "themes": [
+        "Politics"
+      ],
+      "foundVia": "bing",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261128-the-solihull-observer-7251f4",
+      "status": "approved",
+      "type": "news",
+      "outlet": "The Solihull Observer",
+      "title": "Westminster Diary: Milburn Report boost to helping young people gain confidence",
+      "url": "https://solihullobserver.co.uk/news/westminster-diary-milburn-report-boost-to-helping-young-people-gain-confidence/",
+      "date": "2026-11-28",
+      "summary": "AROUND a million young people aged 16 to 24 across the UK are not in education, employment, or training - commonly known as NEET.",
+      "themes": [
+        "Education & FE"
+      ],
+      "foundVia": "bing",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261126-gov-uk-3f27c5",
+      "status": "approved",
+      "type": "official",
+      "outlet": "GOV.UK",
+      "title": "Evidence Review: Young People and Work",
+      "url": "https://www.gov.uk/government/publications/evidence-review-young-people-and-work",
+      "date": "2026-11-26",
+      "summary": "This report summarises the findings from an evidence review which was commissioned for the Milburn Young People and Work review.",
+      "themes": [],
+      "foundVia": "govuk",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261126-gov-uk-d3ba96",
+      "status": "approved",
+      "type": "official",
+      "outlet": "GOV.UK",
+      "title": "Young people and work: ‘test and learn’ research",
+      "url": "https://www.gov.uk/government/publications/young-people-and-work-test-and-learn-research",
+      "date": "2026-11-26",
+      "summary": "This report summarises the findings from 3 ‘test and learn’ research projects commissioned for the Milburn Young people and work review.",
+      "themes": [],
+      "foundVia": "govuk",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261126-morning-star-080a39",
+      "status": "approved",
+      "type": "news",
+      "outlet": "Morning Star",
+      "title": "Disabled young people need opportunities, not benefit cuts and sanctions",
+      "url": "https://morningstaronline.co.uk/article/despite-pr-fanfare-future-remains-nebulous",
+      "date": "2026-11-26",
+      "summary": "ALAN MILBURN’S review into young people not in education, employment or training proposes an overhaul of benefits for disabled people aged 18 to 24.As a disabled claimant, I fear that behind…",
+      "themes": [
+        "Benefits & welfare",
+        "SEND",
+        "Education & FE"
+      ],
+      "foundVia": "bing",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261125-msn-b62587",
+      "status": "approved",
+      "type": "news",
+      "outlet": "MSN",
+      "title": "Milburn report reinforces importance of further education, says The Bedford College Group",
+      "url": "https://www.msn.com/en-gb/money/general/milburn-report-reinforces-importance-of-further-education-says-the-bedford-college-group/ar-AA2id9ud",
+      "date": "2026-11-25",
+      "summary": "The Bedford College Group, which has campuses across Bedfordshire and Northamptonshire, has welcomed the Milburn Report's call for a stronger role for further education, highlighting the potential…",
+      "themes": [
+        "Education & FE"
+      ],
+      "foundVia": "bing",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261120-gov-uk-23e87a",
+      "status": "approved",
+      "type": "official",
+      "outlet": "GOV.UK",
+      "title": "Young people and work review: social media assets",
+      "url": "https://www.gov.uk/government/publications/young-people-and-work-review-social-media-assets",
+      "date": "2026-11-20",
+      "summary": "This toolkit contains a range of social media assets for organisations to download and share across their social media channels.",
+      "themes": [],
+      "foundVia": "govuk",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261118-the-argus-a04fb7",
+      "status": "approved",
+      "type": "news",
+      "outlet": "The Argus",
+      "title": "Hove MP Peter Kyle speaks after Milburn Report publication",
+      "url": "https://www.theargus.co.uk/news/26739136.hove-mp-peter-kyle-speaks-milburn-report-plublication/",
+      "date": "2026-11-18",
+      "summary": "This article is brought to you by our exclusive subscriber partnership with our sister title USA Today, and has been written by our American colleagues. It does not necessarily reflect the view of…",
+      "themes": [
+        "Politics"
+      ],
+      "foundVia": "bing",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261117-bbc-7ea0a4",
+      "status": "approved",
+      "type": "news",
+      "outlet": "BBC",
+      "title": "'Without a job, you're quite limited,' say Neets",
+      "url": "https://www.bbc.com/news/articles/c68j49pd7x1yo",
+      "date": "2026-11-17",
+      "summary": "Young people in Kent who are not in work say not having a job can leave life \"quite limited\", and a financial struggle. A report by former Labour minister Alan Milburn, due to be published on…",
+      "themes": [
+        "Politics"
+      ],
+      "foundVia": "bing",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261117-city-a-m-ccbb61",
+      "status": "approved",
+      "type": "news",
+      "outlet": "City A.M.",
+      "title": "Milburn review tells Healey to find billions more in public spending",
+      "url": "https://www.msn.com/en-gb/news/other/milburn-review-tells-healey-to-find-billions-more-in-public-spending/ar-AA2hC9a2",
+      "date": "2026-11-17",
+      "summary": "Alan Milburn’s review on youth joblessness has urged John Healey to find billions of pounds more in spending each year on young people in order to deliver projected savings in 10 years’ time.",
+      "themes": [
+        "Economy"
+      ],
+      "foundVia": "bing",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261117-financial-times-e3cc24",
+      "status": "approved",
+      "type": "news",
+      "outlet": "Financial Times",
+      "title": "The Milburn review into young people and work: the key points",
+      "url": "https://www.ft.com/content/3d1308a7-e10b-462a-aaca-5378d79d14f5?googsrc=ai-uk",
+      "date": "2026-11-17",
+      "summary": "A 267-page report by Alan Milburn published on Tuesday sets out a blueprint to reshape swaths of the British state to create 600,000 jobs and training places for young people.",
+      "themes": [],
+      "foundVia": "bing",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261117-gov-uk-1ab2e8",
+      "status": "approved",
+      "type": "official",
+      "outlet": "GOV.UK",
+      "title": "Government commits to new settlement for young people and to invest in success rather than pay for failure",
+      "url": "https://www.gov.uk/government/news/government-commits-to-new-settlement-for-young-people-and-to-invest-in-success-rather-than-pay-for-failure",
+      "date": "2026-11-17",
+      "summary": "In response to Alan Milburn’s landmark review, the Government is committing to a fundamental overhaul of the way we support young people to grow up and get into work…",
+      "themes": [
+        "Politics"
+      ],
+      "foundVia": "govuk",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261117-gov-uk-3486d6",
+      "status": "approved",
+      "type": "official",
+      "outlet": "GOV.UK",
+      "title": "The independent Young People and Work Review: what it means for young people",
+      "url": "https://www.gov.uk/government/news/the-independent-young-people-and-work-review-what-it-means-for-young-people",
+      "date": "2026-11-17",
+      "summary": "A response from the Department for Work and Pensions to the independent Young People and Work Review, published on 17 November 2026.",
+      "themes": [],
+      "foundVia": "govuk",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261117-gov-uk-794bbb",
+      "status": "approved",
+      "type": "official",
+      "outlet": "GOV.UK",
+      "title": "From a Welfare State to a Working State: a new settlement for the next generation",
+      "url": "https://www.gov.uk/government/publications/from-a-welfare-state-to-a-working-state-a-new-settlement-for-the-next-generation",
+      "date": "2026-11-17",
+      "summary": "The young people and work report is an independent review of the increase in the number of young people who are not in education, employment or training (NEET).",
+      "themes": [
+        "Benefits & welfare",
+        "Education & FE"
+      ],
+      "foundVia": "govuk",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261117-gov-uk-8d3a40",
+      "status": "approved",
+      "type": "official",
+      "outlet": "GOV.UK",
+      "title": "Work and Pensions Secretary statement on the Milburn review into young people and work",
+      "url": "https://www.gov.uk/government/speeches/work-and-pensions-secretary-statement-on-the-milburn-review-into-young-people-and-work",
+      "date": "2026-11-17",
+      "summary": "The Rt Hon Pat McFadden MP, Secretary of State for Work and Pensions, responded to the publication of the independent Milburn review into young people and work.",
+      "themes": [
+        "Politics"
+      ],
+      "foundVia": "govuk",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261117-gov-uk-d6ec79",
+      "status": "approved",
+      "type": "official",
+      "outlet": "GOV.UK",
+      "title": "Alan Milburn Appointed Chair of the new Youth Opportunities Unit",
+      "url": "https://www.gov.uk/government/news/alan-milburn-appointed-chair-of-the-new-youth-opportunities-unit",
+      "date": "2026-11-17",
+      "summary": "New Unit will drive the cross-system changes needed to deliver greater opportunities and support for young people.",
+      "themes": [],
+      "foundVia": "govuk",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261117-gov-uk-d78018",
+      "status": "approved",
+      "type": "official",
+      "outlet": "GOV.UK",
+      "title": "Government fires starting gun on new settlement for young people",
+      "url": "https://www.gov.uk/government/news/government-fires-starting-gun-on-new-settlement-for-young-people",
+      "date": "2026-11-17",
+      "summary": "Education Secretary says Milburn’s review is “clarion call for change” as she lays the foundations of a new settlement for young people.",
+      "themes": [
+        "Education & FE",
+        "Politics"
+      ],
+      "foundVia": "govuk",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261117-london-evening-f917f0",
+      "status": "approved",
+      "type": "news",
+      "outlet": "London Evening",
+      "title": "Swinney warns of ‘significant financial implications’ of Milburn review",
+      "url": "https://www.standard.co.uk/news/politics/alan-milburn-scottish-government-scotland-daniel-johnson-government-b1305264.html",
+      "date": "2026-11-17",
+      "summary": "The review proposed sweeping changes to get more young people back to work. John Swinney has described a proposed package of reforms to get young people into work as a “substantial contribution”,…",
+      "themes": [],
+      "foundVia": "bing",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261117-solicitors-journal-dd6b82",
+      "status": "approved",
+      "type": "news",
+      "outlet": "Solicitors Journal",
+      "title": "Milburn Report calls for reform collaboration",
+      "url": "https://www.solicitorsjournal.com/sjarticle/milburn-report-calls-for-reform-collaboration--",
+      "date": "2026-11-17",
+      "summary": "The Milburn Report highlights the urgent need for collaborative reforms to support young people and employers The Milburn Report presents significant insights for employers regarding youth…",
+      "themes": [
+        "Employers"
+      ],
+      "foundVia": "bing",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261117-stv-news-ccf4ec",
+      "status": "approved",
+      "type": "news",
+      "outlet": "STV News",
+      "title": "Milburn review urges 'radical' welfare reforms to tackle youth unemployment",
+      "url": "https://news.stv.tv/world/milburn-review-urges-radical-welfare-reforms-to-tackle-youth-unemployment",
+      "date": "2026-11-17",
+      "summary": "Nearly half a million young people could be helped into work by 2036, the Milburn report says, but it warns reforms will \"not be pain-free\".",
+      "themes": [
+        "Benefits & welfare"
+      ],
+      "foundVia": "bing",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261117-the-guardian-b6d89b",
+      "status": "approved",
+      "type": "news",
+      "outlet": "The Guardian",
+      "title": "Who are the Neets? UK youth job crisis in five charts",
+      "url": "https://www.theguardian.com/society/2026/nov/17/who-are-neets-uk-youth-job-crisis-charts",
+      "date": "2026-11-17",
+      "summary": "Bringing the number not in education, employment or training down from a decade high will be tough. Here’s…",
+      "themes": [
+        "Education & FE"
+      ],
+      "foundVia": "bing",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261117-the-independent-2020f1",
+      "status": "approved",
+      "type": "news",
+      "outlet": "The Independent",
+      "title": "Key takeaways from Milburn report into UK’s youth unemployment crisis",
+      "url": "https://www.msn.com/en-gb/news/other/key-takeaways-from-milburn-report-into-uk-s-youth-unemployment-crisis/ar-AA2hz8As",
+      "date": "2026-11-17",
+      "summary": "The key takeaways from Milburn report into UK’s youth unemployment crisis - A new system of welfare payments and career support will be laid out in the ambitious…",
+      "themes": [
+        "Benefits & welfare"
+      ],
+      "foundVia": "bing",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261117-the-independent-be7fe5",
+      "status": "approved",
+      "type": "news",
+      "outlet": "The Independent",
+      "title": "Milburn to unveil plan for unemployed young people – live updates",
+      "url": "https://www.msn.com/en-gb/money/human-resources/milburn-to-unveil-plan-for-unemployed-young-people-live-updates/ar-AA2hAHjM",
+      "date": "2026-11-17",
+      "summary": "Neets latest: Milburn to unveil plan to shake up benefits for 1 million unemployed young people - Proposals include a £3,000 incentive for employers to hire young people not in education, employment…",
+      "themes": [
+        "Benefits & welfare",
+        "Education & FE",
+        "Employers",
+        "Economy"
+      ],
+      "foundVia": "bing",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261117-the-independent-eb58ce",
+      "status": "approved",
+      "type": "news",
+      "outlet": "The Independent",
+      "title": "Cut benefits to reach ‘Neet Zero’, says Milburn report – live",
+      "url": "https://www.msn.com/en-us/money/economy/milburn-to-unveil-plan-for-unemployed-young-people-live-updates/ar-AA2hBpVJ",
+      "date": "2026-11-17",
+      "summary": "Milburn report live: Cut benefits and offer employers cash to reach ‘Neet Zero’, says major review - Major report urges government to crack down on benefits for under-25s and offer employers…",
+      "themes": [
+        "Benefits & welfare",
+        "Employers",
+        "Politics"
+      ],
+      "foundVia": "bing",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261117-the-mirror-487bdd",
+      "status": "approved",
+      "type": "news",
+      "outlet": "The Mirror",
+      "title": "Alan Milburn ‘Neets’ report in full including major benefits changes for under-25s",
+      "url": "https://www.mirror.co.uk/news/politics/milburn-report-neets-benefits-changes-37883200",
+      "date": "2026-11-17",
+      "summary": "Some young people face losing out on financial support under a controversial welfare shake-up, Alan Milburn has warned. The former Labour Health Secretary says his plan to tackle Britain’s…",
+      "themes": [
+        "Benefits & welfare",
+        "Politics"
+      ],
+      "foundVia": "bing",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261117-the-star-8527d6",
+      "status": "approved",
+      "type": "news",
+      "outlet": "The Star",
+      "title": "Sheffield Professor urges tailored approach to youth unemployment amid Milburn’s NEET report",
+      "url": "https://www.thestar.co.uk/education/milburn-unveils-ps58bn-youth-jobs-plan-9356333",
+      "date": "2026-11-17",
+      "summary": "As Alan Milburn’s report proposes billions in spending and welfare reforms to tackle young people not in education, employment or training, a Sheffield economics professor cautions against…",
+      "themes": [
+        "Benefits & welfare",
+        "Education & FE",
+        "Economy"
+      ],
+      "foundVia": "bing",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261117-wales-online-ec53f6",
+      "status": "approved",
+      "type": "news",
+      "outlet": "Wales Online",
+      "title": "Milburn Report five key points in plan to get young people off benefits",
+      "url": "https://www.msn.com/en-gb/news/other/milburn-report-five-key-points-in-plan-to-get-young-people-off-benefits/ar-AA2hBzne",
+      "date": "2026-11-17",
+      "summary": "The 250-page report covers everything from employment and health to schools and…",
+      "themes": [
+        "Benefits & welfare",
+        "Education & FE"
+      ],
+      "foundVia": "bing",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261117-yahoo-news-uk-1a12e5",
+      "status": "approved",
+      "type": "news",
+      "outlet": "Yahoo News UK",
+      "title": "Milburn report live: PM wants review to be ‘watershed moment’ in youth unemployment crisis",
+      "url": "https://uk.news.yahoo.com/neets-latest-milburn-unveil-plan-071649059.html",
+      "date": "2026-11-17",
+      "summary": "Proposals include a £3,000 incentive for employers to hire young people not in education, employment or…",
+      "themes": [
+        "Education & FE",
+        "Employers",
+        "Economy"
+      ],
+      "foundVia": "bing",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261117-yahoo-news-uk-c6b3b5",
+      "status": "approved",
+      "type": "news",
+      "outlet": "Yahoo News UK",
+      "title": "The Milburn report is a historic achievement but it won’t create a single job",
+      "url": "https://uk.news.yahoo.com/milburn-report-historic-achievement-won-193502337.html",
+      "date": "2026-11-17",
+      "summary": "Add Yahoo as a preferred source to see more of our stories on Google. It must be bad luck – it cannot have been by design – that the Milburn report on youth unemployment dropped at the same time…",
+      "themes": [],
+      "foundVia": "bing",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261116-bbc-0cdca0",
+      "status": "approved",
+      "type": "news",
+      "outlet": "BBC",
+      "title": "What will be in the Milburn report?",
+      "url": "https://www.bbc.co.uk/sounds/play/p0pnfpgh",
+      "date": "2026-11-16",
+      "summary": "We've been hearing a lot in the news about the Milburn report, which is aiming to bring down the number of young people not in education, employment or training or NEETs. The recommendations…",
+      "themes": [
+        "Education & FE"
+      ],
+      "foundVia": "bing",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261116-bbc-371281",
+      "status": "approved",
+      "type": "news",
+      "outlet": "BBC",
+      "title": "Young people describe 'losing hope' and businesses 'squeezed' as government backs plans to tackle Neets crisis",
+      "url": "https://www.bbc.co.uk/news/live/cq20xlrd044lt?googsrc=ai-uk&page=2",
+      "date": "2026-11-16",
+      "summary": "Alan Milburn's review says spending more on opportunities for young people could help get 440,000 young people into work.",
+      "themes": [
+        "Employers",
+        "Politics"
+      ],
+      "foundVia": "bing",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261116-inews-co-uk-6f0cb7",
+      "status": "approved",
+      "type": "news",
+      "outlet": "inews.co.uk",
+      "title": "PIP and UC health cut for under-25s: All the benefits changes in the Milburn review",
+      "url": "https://inews.co.uk/news/politics/all-the-benefits-changes-coming-in-the-milburn-review-4904089",
+      "date": "2026-11-16",
+      "summary": "It is expected under-25s won’t be able to claim PIP or the universal credit health element under proposals by Labour grandee Alan…",
+      "themes": [
+        "Benefits & welfare",
+        "Politics"
+      ],
+      "foundVia": "bing",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261116-manchester-evening-news-f160e7",
+      "status": "approved",
+      "type": "news",
+      "outlet": "Manchester Evening News",
+      "title": "Milburn report calls for 'complete system reset' warning 1.25m young people will be out of work or education",
+      "url": "https://www.manchestereveningnews.co.uk/news/uk-news/milburn-report-calls-complete-system-34920557.amp",
+      "date": "2026-11-16",
+      "summary": "Over a million young people in Britain could be out of work or education if there is no major intervention from the state, a new report will warn on Tuesday. Alan Milburn has vowed to turn a…",
+      "themes": [
+        "Education & FE"
+      ],
+      "foundVia": "bing",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261116-the-guardian-fd7611",
+      "status": "approved",
+      "type": "news",
+      "outlet": "The Guardian",
+      "title": "UK unemployment unexpectedly eases to 4.6% as government releases Milburn report",
+      "url": "https://www.theguardian.com/business/2026/nov/17/uk-unemployment-wage-growth-milburn-report",
+      "date": "2026-11-16",
+      "summary": "Wage growth falls to to 3.5% in September, as ministers examine how best to get young people into…",
+      "themes": [
+        "Politics"
+      ],
+      "foundVia": "bing",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261116-the-mirror-9493ac",
+      "status": "approved",
+      "type": "news",
+      "outlet": "The Mirror",
+      "title": "All the key points to expect in Alan Milburn's 'Neets' review including benefits shake-up",
+      "url": "https://www.mirror.co.uk/news/politics/alan-milburn-neets-report-explained-37882392?int_source=nba",
+      "date": "2026-11-16",
+      "summary": "Alan Milburn will set out a national 10-year mission to slash Britain’s ‘Neet’ rate as he publishes his long-awaited report on Tuesday. The ex-Cabinet minister will insist a “lost generation is…",
+      "themes": [
+        "Benefits & welfare",
+        "Politics"
+      ],
+      "foundVia": "bing",
+      "addedOn": "2026-12-11"
+    },
+    {
+      "id": "20261114-bbc-67107a",
+      "status": "approved",
+      "type": "news",
+      "outlet": "BBC",
+      "title": "Young people should have legal guarantee to job or training, says Milburn",
+      "url": "https://www.msn.com/en-us/news/other/young-people-should-have-legal-guarantee-to-job-or-training-says-milburn/ar-AA2hpIlY",
+      "date": "2026-11-14",
+      "summary": "Speaking to the BBC, Alan Milburn also calls for a radical shift in government spending away from benefits for young people.",
+      "themes": [
+        "Benefits & welfare",
+        "Politics"
+      ],
+      "foundVia": "bing",
+      "addedOn": "2026-12-11"
+    },
+    {
       "id": "20261105-birmingham-live-c8113b",
       "status": "approved",
       "type": "news",
@@ -2117,6 +3121,21 @@
       "addedOn": "2026-11-03",
       "needsSummary": true,
       "linkIsRedirect": true
+    },
+    {
+      "id": "20260617-children-young-people-no-6abd05",
+      "status": "approved",
+      "type": "news",
+      "outlet": "Children & Young People Now",
+      "title": "Support young people's mental health to deliver on Milburn ambitions",
+      "url": "https://www.cypnow.co.uk/content/comment/support-young-peoples-mental-health-to-deliver-on-milburn-ambitions",
+      "date": "2026-06-17",
+      "summary": "Youth mental health expert, Professor Eamon McCrory sets out four ways that policymakers can turn the evidence on youth inactivity into action on the ground. Professor Eamon McCrory is chief…",
+      "themes": [
+        "Mental health"
+      ],
+      "foundVia": "bing",
+      "addedOn": "2026-12-11"
     },
     {
       "id": "20260617-ukspa-f8b9cb",
